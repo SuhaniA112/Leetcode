@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/shuffle-the-array/",
+  "frontendId": "1470",
+  "title": "Shuffle the Array",
+  "slug": "shuffle-the-array",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/shuffle-the-array/",
+  "primaryDomain": "Arrays",
+  "secondaryDomains": [],
+  "tags": [
+    "Array"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2226224113",
+      "runtime": "65 ms",
+      "memory": "19.3 MB",
+      "solvedAt": "2026-12-27T22:35:13.371Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2026-12-27T22:35:13.371Z"
+}
