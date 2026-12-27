@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+list concatenation
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(n)`
+- Space: `O(n)`
