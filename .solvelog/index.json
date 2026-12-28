@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T05:48:58.686Z",
+  "generatedAt": "2026-12-28T06:22:43.373Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -109,6 +109,48 @@
       },
       "createdAt": "2026-12-28T05:48:05.502Z",
       "updatedAt": "2026-12-28T05:48:57.799Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "645",
+      "title": "Set Mismatch",
+      "slug": "set-mismatch",
+      "difficulty": "Easy",
+      "primaryDomain": "Sorting",
+      "secondaryDomains": [
+        "Hashing",
+        "Arrays",
+        "Bit-Manipulation"
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Bit Manipulation",
+        "Sorting"
+      ],
+      "path": "Sorting/Easy/0645-set-mismatch",
+      "url": "https://leetcode.com/problems/set-mismatch/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "manual",
+          "runtime": "",
+          "memory": "",
+          "solvedAt": "2026-12-28T06:22:42.676Z",
+          "syncSource": "manual",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-28T06:22:42.676Z",
+      "updatedAt": "2026-12-28T06:22:42.676Z"
     }
   ]
 }

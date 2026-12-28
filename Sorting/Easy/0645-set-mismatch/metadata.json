@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/set-mismatch/",
+  "frontendId": "645",
+  "title": "Set Mismatch",
+  "slug": "set-mismatch",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/set-mismatch/",
+  "primaryDomain": "Sorting",
+  "secondaryDomains": [
+    "Hashing",
+    "Arrays",
+    "Bit-Manipulation"
+  ],
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Bit Manipulation",
+    "Sorting"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "manual",
+      "runtime": "",
+      "memory": "",
+      "solvedAt": "2026-12-28T06:22:42.676Z",
+      "syncSource": "manual",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2026-12-28T06:22:42.676Z"
+}
