@@ -20,11 +20,7 @@
 
 <!-- This section is yours. SolveLog preserves everything below the generated block. -->
 
-### Approach
-
-Write the key observation and reasoning here.
-
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(n)`
+- Space: `O(1)`
