@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+m is the largest value in target
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(m)`
+- Space: `O(m)`
