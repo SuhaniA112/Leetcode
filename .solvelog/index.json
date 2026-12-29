@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T06:22:43.373Z",
+  "generatedAt": "2026-12-29T04:19:25.986Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -151,6 +151,47 @@
       },
       "createdAt": "2026-12-28T06:22:42.676Z",
       "updatedAt": "2026-12-28T06:22:42.676Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "primaryDomain": "Sorting",
+      "secondaryDomains": [
+        "Hashing",
+        "Arrays"
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting Sort"
+      ],
+      "path": "Sorting/Easy/1365-how-many-numbers-are-smaller-than-the-current-number",
+      "url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2227075993",
+          "runtime": "0 ms",
+          "memory": "19.1 MB",
+          "solvedAt": "2026-12-29T04:19:25.278Z",
+          "syncSource": "manual",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-29T04:19:25.278Z",
+      "updatedAt": "2026-12-29T04:19:25.278Z"
     }
   ]
 }
