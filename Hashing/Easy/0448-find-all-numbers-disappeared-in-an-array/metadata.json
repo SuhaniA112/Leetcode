@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+  "frontendId": "448",
+  "title": "Find All Numbers Disappeared in an Array",
+  "slug": "find-all-numbers-disappeared-in-an-array",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/",
+  "primaryDomain": "Hashing",
+  "secondaryDomains": [
+    "Arrays"
+  ],
+  "tags": [
+    "Array",
+    "Hash Table"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2227078770",
+      "runtime": "35 ms",
+      "memory": "39.1 MB",
+      "solvedAt": "2026-12-29T04:24:11.243Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2026-12-29T04:24:11.243Z"
+}
