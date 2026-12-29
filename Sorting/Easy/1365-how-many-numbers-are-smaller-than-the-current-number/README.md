@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+cumulative freq array for optimizing
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(n + k)`
+- Space: `O(n + k)`
