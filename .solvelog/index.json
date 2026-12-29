@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T05:05:56.171Z",
+  "generatedAt": "2026-12-29T21:55:14.375Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -230,6 +230,46 @@
       },
       "createdAt": "2026-12-29T04:24:11.243Z",
       "updatedAt": "2026-12-29T05:05:55.234Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "1441",
+      "title": "Build an Array With Stack Operations",
+      "slug": "build-an-array-with-stack-operations",
+      "difficulty": "Medium",
+      "primaryDomain": "Stacks-and-Queues",
+      "secondaryDomains": [
+        "Arrays",
+        "Simulation"
+      ],
+      "tags": [
+        "Array",
+        "Stack",
+        "Simulation"
+      ],
+      "path": "Stacks-and-Queues/Medium/1441-build-an-array-with-stack-operations",
+      "url": "https://leetcode.com/problems/build-an-array-with-stack-operations/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2227732847",
+          "runtime": "0 ms",
+          "memory": "19.1 MB",
+          "solvedAt": "2026-12-29T21:55:13.590Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-29T21:55:13.590Z",
+      "updatedAt": "2026-12-29T21:55:13.590Z"
     }
   ]
 }
