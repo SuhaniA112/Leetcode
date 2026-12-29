@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+optimize space by using input array 
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(n)`
+- Space: `O(1)`
