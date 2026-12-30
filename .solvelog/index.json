@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T21:55:14.375Z",
+  "generatedAt": "2026-12-30T19:18:14.736Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -270,6 +270,46 @@
       },
       "createdAt": "2026-12-29T21:55:13.590Z",
       "updatedAt": "2026-12-29T21:55:13.590Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "1404",
+      "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+      "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+      "difficulty": "Medium",
+      "primaryDomain": "Strings",
+      "secondaryDomains": [
+        "Bit-Manipulation",
+        "Simulation"
+      ],
+      "tags": [
+        "String",
+        "Bit Manipulation",
+        "Simulation"
+      ],
+      "path": "Strings/Medium/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+      "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2228424807",
+          "runtime": "3 ms",
+          "memory": "19.7 MB",
+          "solvedAt": "2026-12-30T19:18:14.022Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-30T19:18:14.022Z",
+      "updatedAt": "2026-12-30T19:18:14.022Z"
     }
   ]
 }
