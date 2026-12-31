@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+L is the length of the binary string
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(L)`
+- Space: `O(1)`
