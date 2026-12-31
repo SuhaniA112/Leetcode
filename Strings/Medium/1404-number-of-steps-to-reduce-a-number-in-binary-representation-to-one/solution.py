@@ -1,13 +1,15 @@
 class Solution:
     def numSteps(self, s: str) -> int:
-        i = 0
+        steps = 0
+        carry = 0
 
-        while s != "1":
-            if s[-1] == '0':
-                s = s[:-1]
+        for i in range(len(s) - 1, 0, -1):
+            bit = int(s[i]) + carry
+
+            if bit == 1:
+                steps += 2
+                carry = 1
             else:
-                s = bin(int(s, 2) + 1)[2:]
+                steps += 1
 
-            i += 1
-
-        return i
+        return steps + carry
