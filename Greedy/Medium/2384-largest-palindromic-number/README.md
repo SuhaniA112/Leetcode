@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+replacing repeated string operations w array and .join() !!
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(n)`
+- Space: `O(n)`
