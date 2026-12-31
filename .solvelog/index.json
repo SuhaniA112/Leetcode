@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T05:37:08.816Z",
+  "generatedAt": "2026-12-31T06:50:01.024Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -351,6 +351,48 @@
       },
       "createdAt": "2026-12-31T05:35:01.005Z",
       "updatedAt": "2026-12-31T05:37:07.892Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "1386",
+      "title": "Cinema Seat Allocation",
+      "slug": "cinema-seat-allocation",
+      "difficulty": "Medium",
+      "primaryDomain": "Greedy",
+      "secondaryDomains": [
+        "Hashing",
+        "Arrays",
+        "Bit-Manipulation"
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Greedy",
+        "Bit Manipulation"
+      ],
+      "path": "Greedy/Medium/1386-cinema-seat-allocation",
+      "url": "https://leetcode.com/problems/cinema-seat-allocation/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2228674740",
+          "runtime": "83 ms",
+          "memory": "23.3 MB",
+          "solvedAt": "2026-12-31T06:50:00.328Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-31T06:50:00.328Z",
+      "updatedAt": "2026-12-31T06:50:00.328Z"
     }
   ]
 }
