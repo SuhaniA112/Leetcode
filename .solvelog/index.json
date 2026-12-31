@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T01:08:21.908Z",
+  "generatedAt": "2026-12-31T05:35:01.778Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -310,6 +310,47 @@
       },
       "createdAt": "2026-12-30T19:18:14.022Z",
       "updatedAt": "2026-12-31T01:08:20.962Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "2384",
+      "title": "Largest Palindromic Number",
+      "slug": "largest-palindromic-number",
+      "difficulty": "Medium",
+      "primaryDomain": "Greedy",
+      "secondaryDomains": [
+        "Hashing",
+        "Strings"
+      ],
+      "tags": [
+        "Hash Table",
+        "String",
+        "Greedy",
+        "Counting"
+      ],
+      "path": "Greedy/Medium/2384-largest-palindromic-number",
+      "url": "https://leetcode.com/problems/largest-palindromic-number/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2228619498",
+          "runtime": "42 ms",
+          "memory": "20.4 MB",
+          "solvedAt": "2026-12-31T05:35:01.005Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2026-12-31T05:35:01.005Z",
+      "updatedAt": "2026-12-31T05:35:01.005Z"
     }
   ]
 }

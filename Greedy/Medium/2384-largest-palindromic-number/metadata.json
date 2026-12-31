@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/largest-palindromic-number/",
+  "frontendId": "2384",
+  "title": "Largest Palindromic Number",
+  "slug": "largest-palindromic-number",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/largest-palindromic-number/",
+  "primaryDomain": "Greedy",
+  "secondaryDomains": [
+    "Hashing",
+    "Strings"
+  ],
+  "tags": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Counting"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2228619498",
+      "runtime": "42 ms",
+      "memory": "20.4 MB",
+      "solvedAt": "2026-12-31T05:35:01.005Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2026-12-31T05:35:01.005Z"
+}
