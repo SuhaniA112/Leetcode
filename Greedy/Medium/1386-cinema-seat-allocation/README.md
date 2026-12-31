@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+m is the number of reserved seats (need to check and store each reserved seat in a dictionary)
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(m)`
+- Space: `O(m)`
