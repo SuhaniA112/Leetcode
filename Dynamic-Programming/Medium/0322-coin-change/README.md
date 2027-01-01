@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+unbounded knapsack
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(nA)`
+- Space: `O(A)`
