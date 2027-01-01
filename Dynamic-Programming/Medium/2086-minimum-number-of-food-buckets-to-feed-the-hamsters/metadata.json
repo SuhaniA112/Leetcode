@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "frontendId": "2086",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "primaryDomain": "Dynamic-Programming",
+  "secondaryDomains": [
+    "Greedy",
+    "Strings"
+  ],
+  "tags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2229797792",
+      "runtime": "35 ms",
+      "memory": "20.1 MB",
+      "solvedAt": "2027-01-01T21:08:50.999Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2027-01-01T21:08:50.999Z"
+}
