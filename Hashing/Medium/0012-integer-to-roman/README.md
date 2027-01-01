@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+the method i used isnt easy to extend, works because of the constraints
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(1)`
+- Space: `O(1)`
