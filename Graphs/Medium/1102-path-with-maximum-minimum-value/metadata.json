@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/path-with-maximum-minimum-value/",
+  "frontendId": "1102",
+  "title": "Path With Maximum Minimum Value",
+  "slug": "path-with-maximum-minimum-value",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/path-with-maximum-minimum-value/",
+  "primaryDomain": "Graphs",
+  "secondaryDomains": [
+    "Heaps",
+    "Binary-Search",
+    "Matrix",
+    "Arrays"
+  ],
+  "tags": [
+    "Array",
+    "Binary Search",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Heap (Priority Queue)",
+    "Matrix",
+    "Dijkstra's Algorithm"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2229812446",
+      "runtime": "286 ms",
+      "memory": "21.1 MB",
+      "solvedAt": "2027-01-01T22:11:20.780Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2027-01-01T22:11:20.780Z"
+}
