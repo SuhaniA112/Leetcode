@@ -12,7 +12,7 @@
 
 | Language | Runtime | Memory | Saved |
 |---|---:|---:|---|
-| [Python](./solution.py) | 11 ms | 23.5 MB | Jan 01, 2027 |
+| [Python](./solution.py) | 10 ms | 23.6 MB | Jan 01, 2027 |
 
 <!-- SOLVELOG:GENERATED:END -->
 

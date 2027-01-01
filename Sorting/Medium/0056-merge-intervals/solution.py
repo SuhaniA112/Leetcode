@@ -1,7 +1,7 @@
 class Solution:
     def merge(self, intervals: list[list[int]]) -> list[list[int]]:
         
-        intervals = sorted(intervals)
+        intervals.sort()
         fin = []
 
         for s, e in intervals:
