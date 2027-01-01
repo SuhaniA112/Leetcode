@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T22:11:21.434Z",
+  "generatedAt": "2027-01-01T22:17:55.618Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -605,6 +605,45 @@
       },
       "createdAt": "2027-01-01T22:11:20.780Z",
       "updatedAt": "2027-01-01T22:11:20.780Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "difficulty": "Medium",
+      "primaryDomain": "Sorting",
+      "secondaryDomains": [
+        "Arrays"
+      ],
+      "tags": [
+        "Array",
+        "Sorting",
+        "Quicksort"
+      ],
+      "path": "Sorting/Medium/0056-merge-intervals",
+      "url": "https://leetcode.com/problems/merge-intervals/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2229813822",
+          "runtime": "11 ms",
+          "memory": "23.5 MB",
+          "solvedAt": "2027-01-01T22:17:54.966Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2027-01-01T22:17:54.966Z",
+      "updatedAt": "2027-01-01T22:17:54.966Z"
     }
   ]
 }
