@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/",
+  "frontendId": "2850",
+  "title": "Minimum Moves to Spread Stones Over Grid",
+  "slug": "minimum-moves-to-spread-stones-over-grid",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/minimum-moves-to-spread-stones-over-grid/",
+  "primaryDomain": "Dynamic-Programming",
+  "secondaryDomains": [
+    "Backtracking",
+    "Matrix",
+    "Arrays",
+    "Bit-Manipulation"
+  ],
+  "tags": [
+    "Array",
+    "Dynamic Programming",
+    "Backtracking",
+    "Bit Manipulation",
+    "Matrix",
+    "Bitmask"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2229787177",
+      "runtime": "139 ms",
+      "memory": "20.4 MB",
+      "solvedAt": "2027-01-01T20:28:57.117Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2027-01-01T20:28:57.117Z"
+}
