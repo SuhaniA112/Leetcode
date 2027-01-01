@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/integer-to-roman/",
+  "frontendId": "12",
+  "title": "Integer to Roman",
+  "slug": "integer-to-roman",
+  "difficulty": "Medium",
+  "url": "https://leetcode.com/problems/integer-to-roman/",
+  "primaryDomain": "Hashing",
+  "secondaryDomains": [
+    "Strings",
+    "Math"
+  ],
+  "tags": [
+    "Hash Table",
+    "Math",
+    "String"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2229815398",
+      "runtime": "7 ms",
+      "memory": "19.6 MB",
+      "solvedAt": "2027-01-01T22:25:52.747Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2027-01-01T22:25:52.747Z"
+}
