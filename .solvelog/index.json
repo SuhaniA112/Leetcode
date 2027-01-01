@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T21:16:54.043Z",
+  "generatedAt": "2027-01-01T21:33:03.876Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -520,6 +520,44 @@
       },
       "createdAt": "2027-01-01T21:16:53.351Z",
       "updatedAt": "2027-01-01T21:16:53.351Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "309",
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "difficulty": "Medium",
+      "primaryDomain": "Dynamic-Programming",
+      "secondaryDomains": [
+        "Arrays"
+      ],
+      "tags": [
+        "Array",
+        "Dynamic Programming"
+      ],
+      "path": "Dynamic-Programming/Medium/0309-best-time-to-buy-and-sell-stock-with-cooldown",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2229803668",
+          "runtime": "0 ms",
+          "memory": "19.6 MB",
+          "solvedAt": "2027-01-01T21:33:03.166Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2027-01-01T21:33:03.166Z",
+      "updatedAt": "2027-01-01T21:33:03.166Z"
     }
   ]
 }
