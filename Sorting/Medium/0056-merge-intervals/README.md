@@ -22,9 +22,9 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+auxillary space is O(1), output can be up to O(n)
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(nlog(n))`
+- Space: `O(n)`
