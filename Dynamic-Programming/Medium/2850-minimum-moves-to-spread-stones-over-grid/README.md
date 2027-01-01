@@ -22,9 +22,10 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+memoization!
+s is the number of possible states
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(S)`
+- Space: `O(S)`
