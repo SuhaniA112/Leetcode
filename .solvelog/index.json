@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T22:25:53.342Z",
+  "generatedAt": "2027-01-02T02:32:01.236Z",
   "problems": [
     {
       "platform": "leetcode",
@@ -684,6 +684,46 @@
       },
       "createdAt": "2027-01-01T22:25:52.747Z",
       "updatedAt": "2027-01-01T22:25:52.747Z"
+    },
+    {
+      "platform": "leetcode",
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "primaryDomain": "Sorting",
+      "secondaryDomains": [
+        "Hashing",
+        "Arrays"
+      ],
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting"
+      ],
+      "path": "Sorting/Easy/1636-sort-array-by-increasing-frequency",
+      "url": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "languages": {
+        "python3": {
+          "label": "Python",
+          "filename": "solution.py",
+          "latestSubmissionId": "2229866643",
+          "runtime": "3 ms",
+          "memory": "19.7 MB",
+          "solvedAt": "2027-01-02T02:32:00.567Z",
+          "syncSource": "accepted",
+          "context": {
+            "kind": "practice",
+            "contestId": "",
+            "contestTitle": "",
+            "contestUrl": "",
+            "contestEndsAt": "",
+            "releasedFromVault": false
+          }
+        }
+      },
+      "createdAt": "2027-01-02T02:32:00.567Z",
+      "updatedAt": "2027-01-02T02:32:00.567Z"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "platform": "leetcode",
+  "source": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+  "frontendId": "1636",
+  "title": "Sort Array by Increasing Frequency",
+  "slug": "sort-array-by-increasing-frequency",
+  "difficulty": "Easy",
+  "url": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+  "primaryDomain": "Sorting",
+  "secondaryDomains": [
+    "Hashing",
+    "Arrays"
+  ],
+  "tags": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+  ],
+  "languages": {
+    "python3": {
+      "label": "Python",
+      "filename": "solution.py",
+      "latestSubmissionId": "2229866643",
+      "runtime": "3 ms",
+      "memory": "19.7 MB",
+      "solvedAt": "2027-01-02T02:32:00.567Z",
+      "syncSource": "accepted",
+      "context": {
+        "kind": "practice",
+        "contestId": "",
+        "contestTitle": "",
+        "contestUrl": "",
+        "contestEndsAt": "",
+        "releasedFromVault": false
+      }
+    }
+  },
+  "lastContext": {
+    "kind": "practice",
+    "contestId": "",
+    "contestTitle": "",
+    "contestUrl": "",
+    "contestEndsAt": "",
+    "releasedFromVault": false
+  },
+  "updatedAt": "2027-01-02T02:32:00.567Z"
+}
