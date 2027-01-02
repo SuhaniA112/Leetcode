@@ -22,7 +22,7 @@
 
 ### Approach
 
-Write the key observation and reasoning here.
+counter + other python in-built functions
 
 ### Complexity
 
