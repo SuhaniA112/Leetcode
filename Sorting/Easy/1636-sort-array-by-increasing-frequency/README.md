@@ -26,5 +26,5 @@ Write the key observation and reasoning here.
 
 ### Complexity
 
-- Time: `O(?)`
-- Space: `O(?)`
+- Time: `O(nlog(n))`
+- Space: `O(n)`
